@@ -1,0 +1,96 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "OpenCV_Exam",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "task2_gray::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-task2_gray-Debug-0f48a06c539ec5f4a94f.json",
+					"name" : "task2_gray",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "task3_blackbg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-task3_blackbg-Debug-5200227d096ef2a52ed3.json",
+					"name" : "task3_blackbg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "task4_rgb::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-task4_rgb-Debug-b9191087695c98442cf4.json",
+					"name" : "task4_rgb",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "task5_contour::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-task5_contour-Debug-2821644304a22c57ccd6.json",
+					"name" : "task5_contour",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "task6_rotate::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-task6_rotate-Debug-48866a22f417955e39d8.json",
+					"name" : "task6_rotate",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/jay/opencv_exam/build",
+		"source" : "/home/jay/opencv_exam"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

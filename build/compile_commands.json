@@ -1,0 +1,27 @@
+[
+{
+  "directory": "/home/jay/opencv_exam/build",
+  "command": "/usr/bin/c++  -isystem /usr/include/opencv4 -g -std=gnu++11 -o CMakeFiles/task2_gray.dir/src/task2_gray.cpp.o -c /home/jay/opencv_exam/src/task2_gray.cpp",
+  "file": "/home/jay/opencv_exam/src/task2_gray.cpp"
+},
+{
+  "directory": "/home/jay/opencv_exam/build",
+  "command": "/usr/bin/c++  -isystem /usr/include/opencv4 -g -std=gnu++11 -o CMakeFiles/task3_blackbg.dir/src/task3_blackbg.cpp.o -c /home/jay/opencv_exam/src/task3_blackbg.cpp",
+  "file": "/home/jay/opencv_exam/src/task3_blackbg.cpp"
+},
+{
+  "directory": "/home/jay/opencv_exam/build",
+  "command": "/usr/bin/c++  -isystem /usr/include/opencv4 -g -std=gnu++11 -o CMakeFiles/task4_rgb.dir/src/task4_rgb.cpp.o -c /home/jay/opencv_exam/src/task4_rgb.cpp",
+  "file": "/home/jay/opencv_exam/src/task4_rgb.cpp"
+},
+{
+  "directory": "/home/jay/opencv_exam/build",
+  "command": "/usr/bin/c++  -isystem /usr/include/opencv4 -g -std=gnu++11 -o CMakeFiles/task5_contour.dir/src/task5_contour.cpp.o -c /home/jay/opencv_exam/src/task5_contour.cpp",
+  "file": "/home/jay/opencv_exam/src/task5_contour.cpp"
+},
+{
+  "directory": "/home/jay/opencv_exam/build",
+  "command": "/usr/bin/c++  -isystem /usr/include/opencv4 -g -std=gnu++11 -o CMakeFiles/task6_rotate.dir/src/task6_rotate.cpp.o -c /home/jay/opencv_exam/src/task6_rotate.cpp",
+  "file": "/home/jay/opencv_exam/src/task6_rotate.cpp"
+}
+]

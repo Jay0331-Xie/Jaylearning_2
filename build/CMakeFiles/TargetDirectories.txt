@@ -1,0 +1,7 @@
+/home/jay/opencv_exam/build/CMakeFiles/task2_gray.dir
+/home/jay/opencv_exam/build/CMakeFiles/task3_blackbg.dir
+/home/jay/opencv_exam/build/CMakeFiles/task4_rgb.dir
+/home/jay/opencv_exam/build/CMakeFiles/task5_contour.dir
+/home/jay/opencv_exam/build/CMakeFiles/task6_rotate.dir
+/home/jay/opencv_exam/build/CMakeFiles/edit_cache.dir
+/home/jay/opencv_exam/build/CMakeFiles/rebuild_cache.dir
